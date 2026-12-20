@@ -39,7 +39,7 @@ a{color:inherit}
 
 /* hero */
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:64px 0 72px}
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:64px 20px 72px}
 .eyebrow{font-size:12px;letter-spacing:.16em;font-weight:700;color:var(--gold);margin:0 0 16px;text-transform:uppercase}
 .hero h1{font-size:clamp(30px,4.6vw,52px);line-height:1.06;font-weight:800;letter-spacing:-1.2px;margin:0 0 18px}
 .hero h1 em{font-style:normal;color:var(--gold)}
@@ -98,20 +98,20 @@ h2{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.8px;margin:0 
 
 /* contact */
 .contact{background:var(--navy);color:#fff}
-.contact-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:44px 0;flex-wrap:wrap}
+.contact-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:44px 20px;flex-wrap:wrap}
 .contact h2{margin:0 0 4px;color:#fff}
 .contact p{margin:0;color:#B7B2D0;font-size:15px}
 .contact a.mail{color:var(--gold);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(242,169,59,.4);padding-bottom:2px}
 
 /* footer */
 footer{background:#fff;border-top:1px solid var(--line)}
-.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 20px;flex-wrap:wrap}
 .foot p{margin:0;font-size:13.5px;color:var(--muted)}
 .foot nav a{font-size:13.5px;color:var(--muted);text-decoration:none;margin-left:20px}
 .foot nav a:hover{color:var(--ink)}
 
 @media (max-width:880px){
-  .hero-in{grid-template-columns:1fr;padding:44px 0 52px;gap:30px}
+  .hero-in{grid-template-columns:1fr;padding:44px 20px 52px;gap:30px}
   .fan{height:320px}
   .product{grid-template-columns:1fr;gap:22px}
   .thumbs{grid-template-columns:repeat(3,1fr);gap:8px}
