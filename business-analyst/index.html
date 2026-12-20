@@ -7,47 +7,13 @@
 <meta name="description" content="8 eBooks, 115 pages. The BA Roadmap, Requirements, SQL, Excel, Jira and Agile, Stakeholders, Interviews and Portfolio Projects. Instant download.">
 
 <script>
-/* ============================================================
-   TWO THINGS TO EDIT. That is all.
-   1. CHECKOUT_URL: paste the Business Analyst Razorpay Payment Page link
-      between the quotes. It is deliberately not set yet.
-   2. META_PIXEL_ID: paste your Meta pixel id, numbers only, between the quotes.
-   Leave either one as it is and the page still works: buy buttons do
-   nothing and no pixel request is sent.
-   ============================================================ */
-/* PLACEHOLDER: no checkout link confirmed for this bundle yet. The buy
-   buttons stay inert until CHECKOUT_URL is a real link. */
+/* Checkout link for the buy buttons. Replace this value when
+   the Razorpay payment page for this bundle is confirmed. */
 var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
-var META_PIXEL_ID = "PIXEL_ID";
-
-/* Meta pixel, PageView. Guarded: if the id is still the placeholder,
-   nothing is loaded and nothing is sent. Errors are swallowed so the
-   page never breaks. */
-(function () {
-  try {
-    if (!/^\d{8,20}$/.test(String(META_PIXEL_ID))) return;
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window,document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', META_PIXEL_ID);
-    fbq('track', 'PageView');
-    var addNoscript = function () {
-      var ns = document.createElement('noscript');
-      ns.innerHTML = '<img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=' + META_PIXEL_ID + '&ev=PageView&noscript=1"/>';
-      document.body.appendChild(ns);
-    };
-    if (document.body) { addNoscript(); }
-    else { document.addEventListener('DOMContentLoaded', addNoscript); }
-  } catch (e) {}
-})();
 </script>
 
 <link rel="stylesheet" href="styles.css">
+<script src="/pixel.js" defer></script>
 </head>
 <body>
 
