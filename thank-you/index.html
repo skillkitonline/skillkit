@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Payment done | Product Management Bundle</title>
+
+<script>
+/* EDIT: paste your Meta pixel id here, numbers only, between the quotes.
+   Same id as index.html. Leave it as the placeholder and nothing is sent. */
+var META_PIXEL_ID = "PIXEL_ID";
+
+/* Meta pixel, Purchase.
+   value is the bundle price only. The three optional add-ons at checkout are
+   NOT added here, so Ads Manager will report a ROAS that reads low on purpose.
+   Judge the ads on cost per purchase, not on ROAS.
+   Guarded: if the id is still the placeholder, nothing loads and nothing is
+   sent. Errors are swallowed so the page never breaks. */
+(function () {
+  try {
+    if (!/^\d{8,20}$/.test(String(META_PIXEL_ID))) return;
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', META_PIXEL_ID);
+    fbq('track', 'Purchase', { value: 299, currency: 'INR' });
+    var addNoscript = function () {
+      var ns = document.createElement('noscript');
+      ns.innerHTML = '<img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=' + META_PIXEL_ID + '&ev=Purchase&cd[value]=299&cd[currency]=INR&noscript=1"/>';
+      document.body.appendChild(ns);
+    };
+    if (document.body) { addNoscript(); }
+    else { document.addEventListener('DOMContentLoaded', addNoscript); }
+  } catch (e) {}
+})();
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<main class="thanks">
+  <p class="eyebrow">Product Management Bundle</p>
+  <h1>Payment done.</h1>
+  <p class="big">Check your email for access.</p>
+
+  <p>The download link goes to the email address you paid with. It can take a few minutes to arrive.</p>
+  <p>If you do not see it, check your spam or promotions folder. Search for "Product Management Bundle".</p>
+
+  <p class="note">After 15 minutes, if the email still has not arrived, write to <a href="mailto:mayursanjaypatil7@gmail.com">mayursanjaypatil7@gmail.com</a> with your payment id from Razorpay. That is the fastest way to get it sorted.</p>
+
+  <p class="back">Nothing else to do here. You can close this tab.</p>
+</main>
+
+</body>
+</html>
