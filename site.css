@@ -44,7 +44,7 @@ h3 { font-size: 19px; margin-bottom: 8px; }
 .brand { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
 .head-note { font-size: 13px; color: var(--muted); }
 
-.hero { padding: 40px 0 8px; }
+.hero { padding-top: 40px; padding-bottom: 8px; }
 .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
 .lede { font-size: 17px; line-height: 1.6; color: #222222; max-width: 620px; }
 
@@ -84,7 +84,7 @@ section { padding: 36px 0; }
 .points strong { display: block; font-size: 16px; font-weight: 700; margin-bottom: 4px; }
 .points span { color: #333333; font-size: 15px; }
 
-.contact { padding: 36px 0 44px; }
+.contact { padding-top: 36px; padding-bottom: 44px; }
 .contact .mail { font-size: 18px; font-weight: 700; }
 
 .site-foot { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 13px; color: var(--muted); }
@@ -92,7 +92,7 @@ section { padding: 36px 0; }
 .foot-links a { color: var(--muted); text-decoration: none; margin-right: 16px; }
 .foot-links a:hover, .foot-links a:focus { color: var(--accent); }
 
-.legal { padding: 36px 0 56px; }
+.legal { padding-top: 36px; padding-bottom: 56px; }
 .legal h1 { font-size: clamp(26px, 6vw, 40px); }
 .legal h2 { font-size: 19px; margin-top: 30px; margin-bottom: 8px; }
 .legal p, .legal li { color: #333333; font-size: 15px; }
