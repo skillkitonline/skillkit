@@ -17,6 +17,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-MX3C4TNN');</script>
 <!-- End Google Tag Manager -->
+<style>
+  /* Self-contained so the 404 cannot depend on a cached stylesheet. */
+  main.err{min-height:calc(100vh - 74px);display:flex;align-items:center;justify-content:center;text-align:center;padding:48px 20px}
+  main.err .err-in{max-width:620px;width:100%}
+  main.err svg.err-mark{display:block;width:120px;height:120px;max-width:120px;max-height:120px;margin:0 auto 36px}
+  main.err svg.err-mark .stair{stroke-dasharray:34;stroke-dashoffset:34;animation:err-draw 1.2s cubic-bezier(.65,0,.35,1) .15s forwards}
+  main.err svg.err-mark .dot{opacity:0;transform-box:fill-box;transform-origin:center;animation:err-pop .55s cubic-bezier(.34,1.56,.64,1) 1s forwards}
+  main.err h1{font-size:clamp(44px,7vw,88px);line-height:.94;margin:0 0 16px;letter-spacing:-.04em;color:#14122B;animation:err-rise .8s cubic-bezier(.2,.7,.2,1) .3s both}
+  main.err p{color:#5C5A70;font-size:clamp(16px,1.5vw,19px);line-height:1.6;max-width:44ch;margin:0 auto 30px;animation:err-rise .8s cubic-bezier(.2,.7,.2,1) .45s both}
+  main.err .btn{animation:err-rise .8s cubic-bezier(.2,.7,.2,1) .6s both}
+  @keyframes err-draw{to{stroke-dashoffset:0}}
+  @keyframes err-pop{to{opacity:1}}
+  @keyframes err-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @media (max-width:760px){main.err svg.err-mark{width:96px;height:96px;max-width:96px;max-height:96px;margin-bottom:28px}}
+  @media (prefers-reduced-motion:reduce){
+    main.err svg.err-mark .stair,main.err svg.err-mark .dot,main.err h1,main.err p,main.err .btn{animation:none}
+    main.err svg.err-mark .stair{stroke-dashoffset:0}
+    main.err svg.err-mark .dot{opacity:1}
+  }
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -42,8 +62,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <main class="err">
-  <div class="wrap err-in">
-    <svg class="err-mark" viewBox="0 0 40 40" aria-hidden="true">
+  <div class="err-in">
+    <svg class="err-mark" width="120" height="120" viewBox="0 0 40 40" aria-hidden="true">
       <rect width="40" height="40" rx="10" fill="#14122B"/>
       <path class="stair" d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
       <circle class="dot" cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/>
