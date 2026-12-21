@@ -201,13 +201,14 @@ h4{font-size:15px;line-height:1.35;letter-spacing:-.01em}
 /* ---------- section header ---------- */
 .sec-head{padding-top:var(--s3);border-top:1px solid var(--line-strong);margin-bottom:var(--s5)}
 .sec-head .eyebrow{margin-bottom:var(--s2)}
-.sec-head h2{margin-bottom:10px;max-width:22ch}
+.sec-head h2{margin-bottom:10px;max-width:26ch}
 .sec-head .sub{max-width:60ch}
 .sec-head--row{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s4);flex-wrap:wrap}
 
 /* ---------- proof strip ---------- */
 .strip{background:var(--navy);color:#EDEBF5;padding:var(--s5) 0}
-.strip-in{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);align-items:start}
+.strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4);align-items:start}
+.strip-in--3{grid-template-columns:repeat(3,1fr)}
 .strip-item{border-left:1px solid rgba(255,255,255,.16);padding-left:var(--s3)}
 .strip-item:first-child{border-left:0;padding-left:0}
 .strip-item strong{display:block;font-size:clamp(28px,4vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1;color:#fff}
@@ -301,6 +302,7 @@ h4{font-size:15px;line-height:1.35;letter-spacing:-.01em}
 
 /* ---------- closing band ---------- */
 .band{background:var(--navy);color:#EDEBF5;padding:var(--s7) 0;position:relative;overflow:hidden}
+.strip + .band{border-top:1px solid rgba(255,255,255,.12)}
 .band::before{
   content:"";position:absolute;right:-8%;top:-40%;width:52%;aspect-ratio:1;border-radius:50%;
   background:radial-gradient(circle,rgba(228,87,46,.22),rgba(228,87,46,0) 65%);
@@ -380,9 +382,9 @@ h4{font-size:15px;line-height:1.35;letter-spacing:-.01em}
   .band-in{grid-template-columns:1fr;align-items:start}
   .buybar{display:flex}
   body.has-buybar{padding-bottom:78px}
-  .strip-in{grid-template-columns:1fr;gap:var(--s3)}
+  .strip-in,.strip-in--3{grid-template-columns:1fr 1fr;gap:var(--s3) var(--s4)}
   .strip-item{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:var(--s3)}
-  .strip-item:first-child{border-top:0;padding-top:0}
+  .strip-item:nth-child(-n+2){border-top:0;padding-top:0}
 }
 @media (max-width:640px){
   :root{--gut:20px;--s7:56px;--s6:40px;--s5:32px;--s4:24px}
