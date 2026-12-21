@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /thank-you/business-analyst/
+Disallow: /thank-you/product-management/
+
+Sitemap: https://skillkit.online/sitemap.xml
