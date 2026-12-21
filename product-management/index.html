@@ -3,60 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Product Management Bundle | 8 eBooks, 545 pages, ₹299</title>
+<title>Product Management Bundle | 8 eBooks, 545 pages, &#8377;299</title>
 <meta name="description" content="8 eBooks, 545 pages. A PM learning ebook, 200 interview questions with answers, 30 solved cases, career roadmap, metrics cheat sheet, templates, resume guide and interview day kit. Instant download.">
-
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/pixel.js" defer></script>
+<script src="/assets/nav.js" defer></script>
+</head>
+<body class="has-buybar">
 <script>
 /* Checkout link for the buy buttons. Replace this value when
    the Razorpay payment page for this bundle is confirmed. */
 var CHECKOUT_URL = "https://rzp.io/rzp/wJKMtc6V";
 </script>
 
-<link rel="stylesheet" href="styles.css">
-<script src="/pixel.js" defer></script>
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-</head>
-<body>
-
-<header class="topbar">
-  <div class="wrap">
-    <span class="wordmark">Product Management Bundle</span>
-    <span class="topbar-price">₹299</span>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
+    <nav class="head-nav" aria-label="Main">
+      <a href="/#bundles">Bundles</a>
+      <a href="/#why">Why Skillkit</a>
+      <a href="#faq">FAQ</a>
+      <a href="mailto:official.digistore7@gmail.com">Contact</a>
+    </nav>
+    <div class="head-act">
+      <a class="btn btn--sm" data-buy href="#buy">Get the bundle</a>
+    </div>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><i></i><i></i><i></i></button>
   </div>
 </header>
 
+<div class="menu" id="menu">
+  <a class="menu-link" href="/#bundles">Bundles <em>01</em></a>
+  <a class="menu-link" href="/#why">Why Skillkit <em>02</em></a>
+  <a class="menu-link" href="#faq">FAQ <em>03</em></a>
+  <a class="menu-link" href="mailto:official.digistore7@gmail.com">Contact <em>04</em></a>
+  <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+  <p class="menu-foot">Product Management Bundle &middot; &#8377;299</p>
+</div>
+
 <main>
 
-  <section class="hero">
+  <section class="hero hero--product">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">8 eBooks &middot; 545 pages &middot; one download</p>
-        <h1>Learn product management from zero.</h1>
-        <p class="subhead">8 eBooks, 545 pages, from fundamentals to interview day.</p>
+        <div class="product-kicker">
+          <span class="badge"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg>Skillkit bundle</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="kmeta">8 eBooks &middot; 545 pages</span>
+        </div>
+        <h1>Product<br>Management<br>Bundle</h1>
+        <p class="sub">Learn product management from zero. Eight eBooks, 545 pages, from the fundamentals to interview day.</p>
+        <div class="price-row">
+          <p class="price">&#8377;299<small>for all 8 eBooks</small></p>
+          <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+        </div>
+        <p class="note">Instant delivery by email &middot; A4 and printable &middot; Readable on your phone</p>
       </div>
-
-      <div class="buyblock">
-        <p class="price">₹299 <span>for all 8 eBooks</span></p>
-        <a class="btn buy" data-buy href="#buy">Get the bundle for ₹299</a>
-        <p class="addons">Three optional add-ons, ₹49 to ₹51 each, are listed below. Tick them at checkout.</p>
+      <div class="hero-art">
+        <div class="stack">
+          <img class="s1" src="covers/cover-02.jpg" alt="Product Management Learning Ebook cover" width="800" height="1132">
+          <img class="s3" src="covers/cover-04.jpg" alt="30 Solved Product Management Cases cover" width="800" height="1132">
+          <img class="s2" src="covers/cover-03.jpg" alt="200 Product Management Questions and Answers cover" width="800" height="1132">
+        </div>
       </div>
-    </div>
-
-    <div class="wrap">
-      <ul class="proof">
-        <li><strong>8</strong><span>eBooks</span></li>
-        <li><strong>545</strong><span>pages</span></li>
-        <li><strong>A4</strong><span>and printable</span></li>
-        <li><strong>Phone</strong><span>friendly</span></li>
-      </ul>
     </div>
   </section>
 
-  <section class="section section-alt">
-    <div class="wrap narrow">
-      <h2>Where most preparation stops</h2>
-      <ul class="lines">
+  <section class="section section--tight section--white">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><strong>8</strong><span>eBooks</span></div>
+        <div class="fact"><strong>545</strong><span>pages</span></div>
+        <div class="fact"><strong>A4</strong><span>and printable</span></div>
+        <div class="fact"><strong>Phone</strong><span>friendly</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>01</b> Where most preparation stops</p>
+        <h2>Everyone reads the theory. Few have the answer written out.</h2>
+      </div>
+      <ul class="changes">
         <li>PM interviews ask for structure, metrics and cases.</li>
         <li>Most candidates have read the theory.</li>
         <li>Few have seen a real answer, written out, in the order it gets said.</li>
@@ -64,69 +96,64 @@ var CHECKOUT_URL = "https://rzp.io/rzp/wJKMtc6V";
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section--white" id="what">
     <div class="wrap">
-      <h2>What is inside</h2>
-      <p class="section-note">Eight eBooks, 545 pages in total. All A4, all printable, all readable on your phone.</p>
-
-      <div class="grid">
-        <figure class="card">
+      <div class="sec-head">
+        <p class="eyebrow"><b>02</b> What is inside</p>
+        <h2>Eight eBooks, 545 pages in total.</h2>
+        <p class="sub">All A4, all printable, all readable on your phone.</p>
+      </div>
+      <div class="covers">
+        <figure class="cover">
           <img src="covers/cover-01.jpg" alt="Product Management Career Roadmap cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>Product Management Career Roadmap</h3>
             <p>How the job works, the five routes in, and a six month plan you can start this week.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-02.jpg" alt="Product Management Learning Ebook cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>Product Management Learning Ebook</h3>
             <p>The work, the frameworks and the numbers behind them, with examples from Indian products.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-03.jpg" alt="200 Product Management Questions and Answers cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>200 Questions and Answers</h3>
             <p>Two hundred questions asked in real interviews, each with a structured answer you can say out loud.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-04.jpg" alt="30 Solved Product Management Cases cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>30 Solved Cases</h3>
             <p>Product sense, metrics, estimation, strategy and design, each one worked end to end with the arithmetic written down.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-05.jpg" alt="PM Metrics Cheat Sheet cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>PM Metrics Cheat Sheet</h3>
             <p>25 products, the numbers that matter for each one, and what a drop is telling you.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-06.jpg" alt="PM Templates cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>PM Templates</h3>
             <p>Five working documents: a PRD, user stories, a prioritisation sheet, a one page roadmap and a metrics tree. A filled example and a blank copy of each.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-07.jpg" alt="PM Resume and LinkedIn Guide cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>Resume and LinkedIn Guide</h3>
             <p>Bullet patterns that survive an interview, a filled one page resume, and headline examples.</p>
           </figcaption>
         </figure>
-
-        <figure class="card">
+        <figure class="cover">
           <img src="covers/cover-08.jpg" alt="Interview Day Kit cover" width="800" height="1132" loading="lazy">
           <figcaption>
             <h3>Interview Day Kit</h3>
@@ -137,39 +164,41 @@ var CHECKOUT_URL = "https://rzp.io/rzp/wJKMtc6V";
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section">
     <div class="wrap">
-      <h2>Add at checkout</h2>
-      <p class="section-note">Three separate eBooks, ₹49 to ₹51 each. They are not part of the bundle.</p>
-
-      <div class="addon-grid">
-        <div class="addon-card">
+      <div class="sec-head">
+        <p class="eyebrow"><b>03</b> Add at checkout</p>
+        <h2>Three separate eBooks, if you want them.</h2>
+        <p class="sub">&#8377;49 to &#8377;51 each. They are not part of the bundle.</p>
+      </div>
+      <div class="addons">
+        <div class="addon">
           <h3>PM Portfolio Starter</h3>
-          <p class="addon-price">₹49</p>
+          <p class="p">&#8377;49</p>
           <p>Three projects filled in end to end, then the same pages blank for yours.</p>
         </div>
-
-        <div class="addon-card">
+        <div class="addon">
           <h3>Five Mock Interviews</h3>
-          <p class="addon-price">₹50</p>
+          <p class="p">&#8377;50</p>
           <p>Five 30 minute rounds with five interviewers who interrupt, and the answer shape that passes next to the one that does not.</p>
         </div>
-
-        <div class="addon-card">
+        <div class="addon">
           <h3>Ten Cases Out Loud</h3>
-          <p class="addon-price">₹51</p>
+          <p class="p">&#8377;51</p>
           <p>Ten of the thirty solved cases written to be spoken, in the words a strong candidate uses.</p>
         </div>
       </div>
-
-      <p class="addon-note">All three are optional. Tick the ones you want on the payment page and the total updates before you pay.</p>
+      <p class="note" style="margin-top:20px">All three are optional. Tick the ones you want on the payment page and the total updates before you pay.</p>
     </div>
   </section>
 
-  <section class="section" id="buy">
-    <div class="wrap narrow">
-      <h2>What you get</h2>
-      <ul class="getlist">
+  <section class="section section--white" id="buy">
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>04</b> What you get</p>
+        <h2>One payment. The files are yours.</h2>
+      </div>
+      <ul class="ticks">
         <li>Eight eBooks, 545 pages in total</li>
         <li>200 interview questions with answers and 30 solved cases inside</li>
         <li>Instant delivery. The download link is emailed to the address you pay with.</li>
@@ -177,101 +206,154 @@ var CHECKOUT_URL = "https://rzp.io/rzp/wJKMtc6V";
         <li>A4 and printable, readable on your phone</li>
         <li>No app, no login, nothing to install</li>
       </ul>
-      <p class="price price-inline">₹299 <span>for all 8 eBooks</span></p>
-      <a class="btn buy" data-buy href="#buy">Get the bundle for ₹299</a>
+      <div class="price-row" style="margin-top:32px">
+        <p class="price">&#8377;299<small>for all 8 eBooks</small></p>
+        <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+      </div>
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section">
     <div class="wrap">
-      <h2>Who this is for</h2>
-      <div class="fornot">
-        <div>
-          <ul class="tick">
-            <li>Students and freshers moving into product roles</li>
-            <li>Analysts, engineers, marketers and founders who have to decide what to build next</li>
-            <li>Anyone with a PM interview in the next few weeks</li>
-            <li>Anyone who wants the material in one place instead of a folder of links</li>
+      <div class="sec-head">
+        <p class="eyebrow"><b>05</b> Who this is for</p>
+        <h2>Read this before you buy.</h2>
+      </div>
+      <div class="cols3">
+        <div class="col">
+          <h3>For you if</h3>
+          <ul class="ticks">
+            <li>You are a student or fresher moving into product roles</li>
+            <li>You are an analyst, engineer, marketer or founder who has to decide what to build next</li>
+            <li>You have a PM interview in the next few weeks</li>
+            <li>You want the material in one place instead of a folder of links</li>
           </ul>
         </div>
-        <div>
-          <p class="notfor-title">Not for you if</p>
-          <ul class="cross">
+        <div class="col">
+          <h3>Not for you if</h3>
+          <ul class="crosses">
             <li>You want a job offer at the end. This is study material, not a placement service.</li>
             <li>You want video lessons or a live cohort. These are eBooks you read.</li>
             <li>You want a certificate.</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>How it reads</h3>
+          <ul class="ticks">
+            <li>One eBook per skill, in the order the work comes at you</li>
+            <li>Every concept ends in a worked answer, a case or a template</li>
+            <li>English, A4, readable on a phone</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap narrow">
-      <h2>Questions</h2>
-      <dl class="faq">
-        <dt>What format is it?</dt>
-        <dd>Eight eBooks. A4, printable, readable on your phone.</dd>
-
-        <dt>How do I get it?</dt>
-        <dd>The download link is emailed to the address you pay with. It usually arrives within a few minutes.</dd>
-
-        <dt>How long do I have access?</dt>
-        <dd>Yours to keep. One payment, no subscription and no renewal.</dd>
-
-        <dt>Does it work on a phone?</dt>
-        <dd>Yes. Every eBook opens on a phone. Print the pages you want if you prefer paper.</dd>
-
-        <dt>Is it in English?</dt>
-        <dd>Yes, all eight eBooks are in English.</dd>
-
-        <dt>What if I do not get the email?</dt>
-        <dd>Check your spam folder first. If it is still missing after 15 minutes, write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id.</dd>
-      </dl>
+  <section class="section section--white" id="faq">
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>06</b> Questions</p>
+        <h2>Everything people ask.</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What do I get?</summary>
+          <div class="a">Eight eBooks. A4, printable, readable on your phone.</div>
+        </details>
+        <details>
+          <summary>How do I get it?</summary>
+          <div class="a">The download link is emailed to the address you pay with. It usually arrives within a few minutes.</div>
+        </details>
+        <details>
+          <summary>How long do I have access?</summary>
+          <div class="a">Yours to keep. One payment, no subscription and no renewal.</div>
+        </details>
+        <details>
+          <summary>Does it work on a phone?</summary>
+          <div class="a">Yes. Every eBook opens on a phone. Print the pages you want if you prefer paper.</div>
+        </details>
+        <details>
+          <summary>Is it in English?</summary>
+          <div class="a">Yes, all eight eBooks are in English.</div>
+        </details>
+        <details>
+          <summary>What if I do not get the email?</summary>
+          <div class="a">Check your spam folder first. If it is still missing after 15 minutes, write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id.</div>
+        </details>
+      </div>
     </div>
   </section>
 
-  <section class="section section-cta">
-    <div class="wrap narrow">
-      <h2>Start with one bundle</h2>
-      <p>8 eBooks, 545 pages. One payment, yours to keep.</p>
-      <p class="price price-inline">₹299</p>
-      <a class="btn buy" data-buy href="#buy">Get the bundle for ₹299</a>
+  <section class="band">
+    <div class="wrap band-in">
+      <div>
+        <p class="eyebrow"><b>07</b> Get the bundle</p>
+        <h2>Start with one bundle.</h2>
+        <p>8 eBooks, 545 pages. One payment, yours to keep.</p>
+      </div>
+      <div>
+        <p class="price" style="color:#fff;margin-bottom:18px">&#8377;299<small style="color:#BDB9D4">for all 8 eBooks</small></p>
+        <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="footer" id="site-footer">
+<footer class="site-foot">
   <div class="wrap">
-    <p class="footer-title">Product Management Bundle</p>
-    <p>8 eBooks, 545 pages. Instant download.</p>
-    <p>Any problem with your order, write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id.</p>
-    <p class="footer-small">For personal use. Please do not share or resell the files.</p>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
+        <p>Practical eBook bundles for product management and business analysis. Delivered by email, yours to keep.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Bundles</h4>
+        <a href="/product-management/">Product Management</a>
+        <a href="/business-analyst/">Business Analyst</a>
+      </div>
+      <div class="foot-col">
+        <h4>Skillkit</h4>
+        <a href="/#why">Why Skillkit</a>
+        <a href="/#faq">FAQ</a>
+        <a href="mailto:official.digistore7@gmail.com">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund/">Refund policy</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; 2026 Skillkit. Digital products, delivered instantly.</span>
+      <span><a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a></span>
+    </div>
   </div>
 </footer>
 
-<div class="stickybar">
-  <div class="stickybar-price">
-    <strong>₹299</strong>
-    <span>8 eBooks, 545 pages</span>
+<div class="buybar">
+  <div>
+    <strong class="price">&#8377;299</strong>
+    <span class="note">8 eBooks, 545 pages</span>
   </div>
-  <a class="btn buy" data-buy href="#buy">Get the bundle</a>
+  <a class="btn" data-buy href="#buy">Get the bundle</a>
 </div>
 
 <script>
-/* Wires every buy button to CHECKOUT_URL. If the placeholder has not been
-   replaced yet, the button does nothing instead of going to a dead link. */
+/* Wires every buy button to CHECKOUT_URL. If the URL is not set yet, the
+   button does nothing instead of going to a dead link. */
 (function () {
   try {
     var url = String(CHECKOUT_URL);
-    var ready = /^https?:\/\/\S+$/.test(url);
+    var ready = /^https?:\/\/[^\s]+$/.test(url);
     var buttons = document.querySelectorAll('[data-buy]');
     for (var i = 0; i < buttons.length; i++) {
       if (ready) {
         buttons[i].setAttribute('href', url);
+        buttons[i].setAttribute('rel', 'noopener');
       } else {
-        buttons[i].addEventListener('click', function (e) { e.preventDefault(); });
+        buttons[i].addEventListener('click', function (ev) { ev.preventDefault(); });
       }
     }
   } catch (e) {}

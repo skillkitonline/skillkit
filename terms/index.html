@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of use | Skillkit</title>
 <meta name="description" content="Terms of use for Skillkit, the seller of digital study bundles.">
-<link rel="stylesheet" href="/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/nav.js" defer></script>
 <script src="/pixel.js" defer></script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -13,11 +14,29 @@
 <body>
 
 <header class="site-head">
-  <div class="wrap head-inner">
-    <a class="brand" href="/">Skillkit</a>
-    <span class="head-note">Digital study bundles</span>
+  <div class="wrap head-in">
+    <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
+    <nav class="head-nav" aria-label="Main">
+      <a href="/#bundles">Bundles</a>
+      <a href="/#why">Why Skillkit</a>
+      <a href="/#faq">FAQ</a>
+      <a href="mailto:official.digistore7@gmail.com">Contact</a>
+    </nav>
+    <div class="head-act">
+      <a class="head-plain" href="/#bundles">See the bundles <span aria-hidden="true">&#8594;</span></a>
+    </div>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><i></i><i></i><i></i></button>
   </div>
 </header>
+
+<div class="menu" id="menu">
+  <a class="menu-link" href="/#bundles">Bundles <em>01</em></a>
+  <a class="menu-link" href="/#why">Why Skillkit <em>02</em></a>
+  <a class="menu-link" href="/#faq">FAQ <em>03</em></a>
+  <a class="menu-link" href="mailto:official.digistore7@gmail.com">Contact <em>04</em></a>
+  <a class="btn btn--lg" href="/#bundles">See the bundles</a>
+  <p class="menu-foot">skillkit.online &middot; official.digistore7@gmail.com</p>
+</div>
 
 <main class="wrap narrow legal">
 <h1>Terms of use</h1>
@@ -51,13 +70,34 @@
 </main>
 
 <footer class="site-foot">
-  <div class="wrap foot-inner">
-    <span>&copy; 2026 Skillkit</span>
-    <span class="foot-links">
-      <a href="/terms/">Terms</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/refund/">Refund policy</a>
-    </span>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
+        <p>Practical eBook bundles for product management and business analysis. Delivered by email, yours to keep.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Bundles</h4>
+        <a href="/product-management/">Product Management</a>
+        <a href="/business-analyst/">Business Analyst</a>
+      </div>
+      <div class="foot-col">
+        <h4>Skillkit</h4>
+        <a href="/#why">Why Skillkit</a>
+        <a href="/#faq">FAQ</a>
+        <a href="mailto:official.digistore7@gmail.com">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund/">Refund policy</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; 2026 Skillkit. Digital products, delivered instantly.</span>
+      <span><a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a></span>
+    </div>
   </div>
 </footer>
 

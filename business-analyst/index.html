@@ -7,8 +7,9 @@
 <meta name="description" content="8 eBooks, 115 pages. The BA Roadmap, requirements, SQL, Excel, Jira and agile, stakeholders, interviews and portfolio projects. Instant download.">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/site.css">
 <script src="/pixel.js" defer></script>
+<script src="/assets/nav.js" defer></script>
 </head>
 <body class="has-buybar">
 <script>
@@ -16,42 +17,68 @@
    payment page for BA is confirmed. Until then the buy buttons do nothing. */
 var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
 </script>
+
 <header class="site-head">
   <div class="wrap head-in">
     <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
-    <nav class="head-nav">
+    <nav class="head-nav" aria-label="Main">
       <a href="/#bundles">Bundles</a>
-      <a href="/#who">Who it is for</a>
+      <a href="/#why">Why Skillkit</a>
+      <a href="#faq">FAQ</a>
       <a href="mailto:official.digistore7@gmail.com">Contact</a>
     </nav>
+    <div class="head-act">
+      <a class="btn btn--sm" data-buy href="#buy">Get the bundle</a>
+    </div>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" hidden><i></i><i></i><i></i></button>
   </div>
 </header>
 
+<div class="menu" id="menu">
+  <a class="menu-link" href="/#bundles">Bundles <em>01</em></a>
+  <a class="menu-link" href="/#why">Why Skillkit <em>02</em></a>
+  <a class="menu-link" href="#faq">FAQ <em>03</em></a>
+  <a class="menu-link" href="mailto:official.digistore7@gmail.com">Contact <em>04</em></a>
+  <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+  <p class="menu-foot">Business Analyst Bundle &middot; &#8377;299</p>
+</div>
+
 <main>
 
-  <section class="section section--tight">
-    <div class="wrap hero-split">
-      <div>
-      <p class="eyebrow">8 eBooks &middot; 115 pages</p>
-      <h1>Business Analyst Bundle</h1>
-      <p class="lede">Eight eBooks that take you from what the job is to a portfolio you can talk about.</p>
-      <p class="price" style="margin:18px 0 20px">&#8377;299<small>for all 8 eBooks</small></p>
-      <p><a class="btn btn--lg" data-buy href="#buy">Get the bundle</a></p>
-      <p class="small" style="margin-top:12px">Instant download &middot; A4 &middot; readable on your phone</p>
+  <section class="hero hero--product">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="product-kicker">
+          <span class="badge"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg>Skillkit bundle</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="kmeta">8 eBooks &middot; 115 pages</span>
+        </div>
+        <h1>Business<br>Analyst<br>Bundle</h1>
+        <p class="sub">Eight eBooks that take you from what the job is to a portfolio you can talk about.</p>
+        <div class="price-row">
+          <p class="price">&#8377;299<small>for all 8 eBooks</small></p>
+          <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+        </div>
+        <p class="note">Instant delivery by email &middot; A4 and printable &middot; Readable on your phone</p>
       </div>
       <div class="hero-art">
-        <img src="covers/cover-01.jpg" alt="The BA Roadmap cover" width="800" height="1132">
+        <div class="stack">
+          <img class="s1" src="covers/cover-02.jpg" alt="Requirements cover" width="800" height="1132">
+          <img class="s3" src="covers/cover-07.jpg" alt="Interviews cover" width="800" height="1132">
+          <img class="s2" src="covers/cover-01.jpg" alt="The BA Roadmap cover" width="800" height="1132">
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--cream">
+  <section class="section section--white" id="what">
     <div class="wrap">
-      <div class="section-head">
-        <h2>What you get</h2>
-        <p>Eight eBooks, 115 pages, plus a four page Start Here guide with the reading order.</p>
+      <div class="sec-head">
+        <p class="eyebrow"><b>01</b> What you get</p>
+        <h2>Eight eBooks, one reading order.</h2>
+        <p class="sub">115 pages in total, plus a four page Start Here guide that tells you which one to open first.</p>
       </div>
-      <div class="covers covers--rows">
+      <div class="covers">
         <figure class="cover">
           <img src="covers/cover-01.jpg" alt="The BA Roadmap cover" width="800" height="1132" loading="lazy">
           <figcaption>
@@ -112,31 +139,32 @@ var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="who">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Who it is for</h2>
+      <div class="sec-head">
+        <p class="eyebrow"><b>02</b> Who it is for</p>
+        <h2>Read this before you buy.</h2>
       </div>
-      <div class="addons">
-        <div class="addon">
+      <div class="cols3">
+        <div class="col">
           <h3>For you if</h3>
-          <ul class="ticks" style="margin-top:10px">
+          <ul class="ticks">
             <li>You are moving into business analysis from support, operations, QA or a non-technical role</li>
             <li>You have a BA interview in the next few weeks</li>
             <li>You want the artefacts, not just the definitions</li>
           </ul>
         </div>
-        <div class="addon">
+        <div class="col">
           <h3>Not for you if</h3>
-          <ul class="crosses" style="margin-top:10px">
+          <ul class="crosses">
             <li>You want a job offer at the end. This is study material, not a placement service.</li>
             <li>You want video lessons or a live cohort. These are eBooks you read.</li>
             <li>You want a certificate.</li>
           </ul>
         </div>
-        <div class="addon">
+        <div class="col">
           <h3>How it reads</h3>
-          <ul class="ticks" style="margin-top:10px">
+          <ul class="ticks">
             <li>One eBook per skill, in the order the work comes at you</li>
             <li>Every concept ends in a worked answer, a case or a template</li>
             <li>English, A4, readable on a phone</li>
@@ -147,9 +175,12 @@ var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
   </section>
 
   <section class="section section--cream">
-    <div class="wrap wrap-narrow">
-      <h2>What changes for you</h2>
-      <ul class="ticks" style="margin-top:18px">
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>03</b> What changes for you</p>
+        <h2>Five things you can do after it.</h2>
+      </div>
+      <ul class="changes">
         <li><strong>You stop collecting links.</strong> One bundle in a fixed order instead of forty tabs you never open again.</li>
         <li><strong>You can write a requirement a developer accepts.</strong> BRD, FRD, user stories and acceptance criteria, with the wording shown.</li>
         <li><strong>You can answer a data question.</strong> The SQL queries and Excel models a BA is actually asked for.</li>
@@ -159,11 +190,12 @@ var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section--white">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Optional add-ons</h2>
-        <p>Three separate files, &#8377;49 to &#8377;51 each. They are not part of the bundle.</p>
+      <div class="sec-head">
+        <p class="eyebrow"><b>04</b> Optional add-ons</p>
+        <h2>Three extra files, if you want them.</h2>
+        <p class="sub">&#8377;49 to &#8377;51 each. They are not part of the bundle and nothing is added unless you choose it.</p>
       </div>
       <div class="addons">
         <div class="addon">
@@ -185,84 +217,121 @@ var CHECKOUT_URL = "RAZORPAY_PAGE_URL_BA";
     </div>
   </section>
 
-  <section class="section section--cream">
+  <section class="section">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Proof, in facts</h2>
-        <p>No testimonials and no student counts here. We would rather show you the contents and let them speak.</p>
+      <div class="sec-head">
+        <p class="eyebrow"><b>05</b> Proof, in facts</p>
+        <h2>No testimonials and no student counts.</h2>
+        <p class="sub">We would rather show you the contents and let them speak.</p>
       </div>
       <div class="facts">
         <div class="fact"><strong>8</strong><span>eBooks</span></div>
         <div class="fact"><strong>115</strong><span>pages</span></div>
         <div class="fact"><strong>A4</strong><span>and printable</span></div>
-        <div class="fact"><strong>Instant</strong><span>download</span></div>
+        <div class="fact"><strong>Instant</strong><span>delivery by email</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="faq">
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>06</b> Questions</p>
+        <h2>Everything people ask.</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What do I get?</summary>
+          <div class="a">Eight eBooks. A4, printable, readable on your phone, plus the Start Here guide with the reading order.</div>
+        </details>
+        <details>
+          <summary>How do I get it?</summary>
+          <div class="a">The download link is emailed to the address you pay with. It usually arrives within a few minutes. If it does not, check spam, then write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id.</div>
+        </details>
+        <details>
+          <summary>How long do I have access?</summary>
+          <div class="a">Yours to keep. One payment, no subscription and no renewal.</div>
+        </details>
+        <details>
+          <summary>Does it work on a phone?</summary>
+          <div class="a">Yes. Every eBook opens on a phone. Print the pages you want if you prefer paper.</div>
+        </details>
+        <details>
+          <summary>Is it in English?</summary>
+          <div class="a">Yes, all eight eBooks are in English.</div>
+        </details>
+        <details>
+          <summary>What if the link does not work?</summary>
+          <div class="a">Write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id and we will send the files again.</div>
+        </details>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap wrap-narrow">
-      <h2>Questions</h2>
-      <dl class="faq" style="margin-top:18px">
-        <dt>What format is it?</dt>
-        <dd>Eight eBooks. A4, printable, readable on your phone.</dd>
-
-        <dt>How do I get it?</dt>
-        <dd>The download link is emailed to the address you pay with. It usually arrives within a few minutes. If it does not, check spam, then write to us with your payment id.</dd>
-
-        <dt>How long do I have access?</dt>
-        <dd>Yours to keep. One payment, no subscription and no renewal.</dd>
-
-        <dt>Does it work on a phone?</dt>
-        <dd>Yes. Every eBook opens on a phone. Print the pages you want if you prefer paper.</dd>
-
-        <dt>Is it in English?</dt>
-        <dd>Yes, all eight eBooks are in English.</dd>
-
-        <dt>What if the link does not work?</dt>
-        <dd>Write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> with your payment id and we will send the files again.</dd>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section section--cream">
-    <div class="wrap wrap-narrow">
-      <h2>Refund and guarantee</h2>
-      <p style="margin-top:14px">These are digital files, so once they have been downloaded they cannot be returned. There is no refund after download, except when a payment fails but you do not get access, or when you are charged twice for the same bundle. In those two cases we refund it.</p>
+    <div class="wrap wrap--mid">
+      <div class="sec-head">
+        <p class="eyebrow"><b>07</b> Refund and guarantee</p>
+        <h2>What happens if a payment goes wrong.</h2>
+      </div>
+      <p>These are digital files, so once they have been downloaded they cannot be returned. There is no refund after download, except when a payment fails but you do not get access, or when you are charged twice for the same bundle. In those two cases we refund it.</p>
       <p>If a payment goes wrong, write to <a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a> within 7 days with the payment id from Razorpay and we reply within 2 working days. The full policy is on the <a href="/refund/">refund page</a>.</p>
-      <p class="small">There is no job guarantee. This is study material that prepares you for the work and the interview.</p>
+      <p class="note">There is no job guarantee. This is study material that prepares you for the work and the interview.</p>
     </div>
   </section>
 
-  <section class="section" id="buy">
-    <div class="wrap wrap-narrow">
-      <h2>Start with one bundle</h2>
-      <p class="lede" style="margin-top:10px">8 eBooks, 115 pages. One payment, yours to keep.</p>
-      <p class="price" style="margin:16px 0 20px">&#8377;299<small>for all 8 eBooks</small></p>
-      <p><a class="btn btn--lg" data-buy href="#buy">Get the bundle</a></p>
+  <section class="band" id="buy">
+    <div class="wrap band-in">
+      <div>
+        <p class="eyebrow"><b>08</b> Get the bundle</p>
+        <h2>Start with one bundle.</h2>
+        <p>8 eBooks, 115 pages. One payment, yours to keep.</p>
+      </div>
+      <div>
+        <p class="price" style="color:#fff;margin-bottom:18px">&#8377;299<small style="color:#BDB9D4">for all 8 eBooks</small></p>
+        <a class="btn btn--lg" data-buy href="#buy">Get the bundle</a>
+      </div>
     </div>
   </section>
 
 </main>
+
 <footer class="site-foot">
-  <div class="wrap foot-in">
+  <div class="wrap">
     <div class="foot-top">
-      <a class="lockup" href="/"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
-      <a class="small" href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a>
+      <div class="foot-brand">
+        <a class="lockup" href="/" aria-label="Skillkit home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#14122B"/><path d="M10 28.5h5.6v-6.2h6v-6.2h6.8" fill="none" stroke="#E4572E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30.4" cy="16.1" r="2.6" fill="#1E9E8A"/></svg><span class="word">Skillkit</span></a>
+        <p>Practical eBook bundles for product management and business analysis. Delivered by email, yours to keep.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Bundles</h4>
+        <a href="/product-management/">Product Management</a>
+        <a href="/business-analyst/">Business Analyst</a>
+      </div>
+      <div class="foot-col">
+        <h4>Skillkit</h4>
+        <a href="/#why">Why Skillkit</a>
+        <a href="/#faq">FAQ</a>
+        <a href="mailto:official.digistore7@gmail.com">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refund/">Refund policy</a>
+      </div>
     </div>
-    <span class="foot-links">
-      <a href="/terms/">Terms</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/refund/">Refund policy</a>
-    </span>
-    <span class="foot-note">&copy; 2026 Skillkit. Digital products, delivered instantly.</span>
+    <div class="foot-bot">
+      <span>&copy; 2026 Skillkit. Digital products, delivered instantly.</span>
+      <span><a href="mailto:official.digistore7@gmail.com">official.digistore7@gmail.com</a></span>
+    </div>
   </div>
 </footer>
 
 <div class="buybar">
   <div>
     <strong class="price">&#8377;299</strong>
-    <span class="small">8 eBooks, 115 pages</span>
+    <span class="note">8 eBooks, 115 pages</span>
   </div>
   <a class="btn" data-buy href="#buy">Get the bundle</a>
 </div>
